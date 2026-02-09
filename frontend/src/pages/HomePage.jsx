@@ -21,8 +21,17 @@ const HomePage = () => {
 
   const fetchFeaturedTreks = async () => {
     try {
+      // First try to get featured treks
       const res = await api.get(`/treks/featured?cb=${Date.now()}`);
-      setFeaturedTreks(res.data.data || []);
+      let treks = res.data.data || [];
+
+      // If no featured treks, fallback to showing latest treks
+      if (treks.length === 0) {
+        const allTreksRes = await api.get(`/treks?limit=6&cb=${Date.now()}`);
+        treks = allTreksRes.data.data || [];
+      }
+
+      setFeaturedTreks(treks);
     } catch (error) {
       console.error('Error fetching featured treks:', error);
     } finally {
@@ -65,6 +74,20 @@ const FeaturedTreksSection = ({ treks, loading }) => {
             {[...Array(6)].map((_, i) => (
               <div key={i} className="h-96 bg-dark-light rounded-2xl animate-pulse" />
             ))}
+          </div>
+        ) : treks.length === 0 ? (
+          <div className="text-center py-16">
+            <div className="text-6xl mb-4">🏔️</div>
+            <h3 className="text-2xl font-semibold mb-2">Adventures Coming Soon!</h3>
+            <p className="text-gray-400 max-w-md mx-auto">
+              We're preparing amazing trekking experiences for you. Check back soon or explore our other offerings.
+            </p>
+            <Link
+              to="/treks"
+              className="inline-flex items-center px-6 py-3 mt-6 bg-forest hover:bg-forest-light rounded-lg font-semibold transition-colors"
+            >
+              Explore All Treks
+            </Link>
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
