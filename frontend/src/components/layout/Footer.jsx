@@ -126,11 +126,22 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="mt-16 pt-8 border-t border-gray-200 text-center text-gray-500 text-sm flex flex-col md:flex-row justify-between items-center">
-          <p>&copy; {new Date().getFullYear()} {safeSettings.siteName}. All rights reserved.</p>
-          <div className="flex space-x-6 mt-4 md:mt-0">
+        <div className="mt-16 pt-8 border-t border-gray-200 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+          <div className="text-center md:text-left mb-4 md:mb-0">
+            <p>&copy; {new Date().getFullYear()} {safeSettings.siteName}™. All rights reserved.</p>
+            <div className="mt-2 text-xs flex flex-col sm:flex-row items-center sm:space-x-2">
+              <span className="opacity-70">
+                Founded by <span className="font-semibold text-gray-700">Vitthal & Haris</span>
+              </span>
+              <span className="hidden sm:inline opacity-30">|</span>
+              <span className="opacity-70">
+                Designed & Developed by <a href="#" className="font-bold text-gray-800 hover:text-primary transition-colors">Divyansh</a>
+              </span>
+            </div>
+          </div>
+          <div className="flex space-x-6">
             <Link to="/about" className="hover:text-primary transition-colors">Privacy Policy</Link>
-            <Link to="/about" className="hover:text-primary transition-colors">Terms of Service</Link>
+            <Link to="/contact" className="hover:text-primary transition-colors">Contact Support</Link>
           </div>
         </div>
       </div>
