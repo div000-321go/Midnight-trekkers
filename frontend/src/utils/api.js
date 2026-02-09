@@ -1,6 +1,25 @@
 import axios from 'axios';
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+// Determine API URL based on environment
+const getApiUrl = () => {
+  // If explicitly set, use that
+  if (import.meta.env.VITE_API_URL) {
+    return import.meta.env.VITE_API_URL;
+  }
+  
+  // In production (on Vercel), the API URL must be set
+  if (import.meta.env.PROD) {
+    console.warn('⚠️ VITE_API_URL not set! API calls may fail.');
+    // Fallback to common Render URL pattern - will be updated
+    return 'https://midnight-trekkers.onrender.com/api';
+  }
+  
+  // Development fallback
+  return 'http://localhost:5000/api';
+};
+
+const API_URL = getApiUrl();
+console.log('🌐 API URL:', API_URL);
 
 // Create axios instance with timeout
 const api = axios.create({
