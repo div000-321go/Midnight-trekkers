@@ -65,7 +65,7 @@ const ReviewSection = ({ trekId }) => {
         {!showForm && (
           <button
             onClick={() => setShowForm(true)}
-            className="px-4 py-2 bg-primary hover:bg-red-600 text-white rounded-lg text-sm font-semibold transition-colors"
+            className="px-4 py-2 bg-primary hover:bg-green-600 text-white rounded-lg text-sm font-semibold transition-colors"
           >
             Write Review
           </button>
@@ -106,8 +106,8 @@ const ReviewSection = ({ trekId }) => {
                   type="button"
                   onClick={() => setFormData({ ...formData, rating: star })}
                   className={`transition-transform hover:scale-110 ${star <= formData.rating
-                      ? 'text-yellow-400'
-                      : 'text-gray-300'
+                    ? 'text-yellow-400'
+                    : 'text-gray-300'
                     }`}
                 >
                   <FiStar size={28} className={star <= formData.rating ? 'fill-yellow-400' : ''} />
@@ -134,7 +134,7 @@ const ReviewSection = ({ trekId }) => {
             <button
               type="submit"
               disabled={submitting}
-              className="px-6 py-3 bg-primary hover:bg-red-600 text-white rounded-lg font-semibold transition-colors disabled:opacity-50"
+              className="px-6 py-3 bg-primary hover:bg-green-600 text-white rounded-lg font-semibold transition-colors disabled:opacity-50"
             >
               {submitting ? 'Submitting...' : 'Submit Review'}
             </button>
@@ -180,8 +180,8 @@ const ReviewSection = ({ trekId }) => {
                         <FiStar
                           key={i}
                           className={`${i < review.rating
-                              ? 'text-yellow-400 fill-yellow-400'
-                              : 'text-gray-300'
+                            ? 'text-yellow-400 fill-yellow-400'
+                            : 'text-gray-300'
                             }`}
                           size={14}
                         />

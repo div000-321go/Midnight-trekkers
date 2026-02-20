@@ -127,7 +127,7 @@ const AdminSettings = () => {
             className="bg-white rounded-xl p-8 shadow-sm border border-gray-200"
           >
             <div className="flex items-center space-x-3 mb-6 border-b border-gray-100 pb-4">
-              <div className="w-10 h-10 rounded-lg bg-red-50 flex items-center justify-center text-primary">
+              <div className="w-10 h-10 rounded-lg bg-green-50 flex items-center justify-center text-primary">
                 <FiImage size={20} />
               </div>
               <h2 className="text-xl font-bold text-gray-800">Hero Section</h2>
@@ -178,7 +178,7 @@ const AdminSettings = () => {
                     htmlFor="video-upload"
                     className={`flex items-center justify-center space-x-2 px-4 py-2 rounded-lg cursor-pointer transition-all shadow-sm ${uploadingVideo
                       ? 'bg-gray-200 text-gray-500 cursor-not-allowed'
-                      : 'bg-white text-primary border border-primary hover:bg-red-50'
+                      : 'bg-white text-primary border border-primary hover:bg-green-50'
                       }`}
                   >
                     {uploadingVideo ? (
@@ -448,7 +448,7 @@ const AdminSettings = () => {
             <button
               type="submit"
               disabled={saving}
-              className="px-8 py-3 bg-primary hover:bg-red-700 text-white rounded-lg font-bold shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 disabled:opacity-70 disabled:cursor-not-allowed flex items-center space-x-2"
+              className="px-8 py-3 bg-primary hover:bg-green-700 text-white rounded-lg font-bold shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 disabled:opacity-70 disabled:cursor-not-allowed flex items-center space-x-2"
             >
               {saving ? (
                 <>

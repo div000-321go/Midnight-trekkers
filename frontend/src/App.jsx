@@ -3,6 +3,7 @@ import { AdminAuthProvider, SiteSettingsProvider } from './context/AdminAuthCont
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import AdminLayout from './components/admin/AdminLayout';
+import ScrollToTop from './components/ScrollToTop';
 import HomePage from './pages/HomePage';
 import TreksPage from './pages/TreksPage';
 import TrekDetailPage from './pages/TrekDetailPage';
@@ -25,6 +26,7 @@ function App() {
   return (
     <AdminAuthProvider>
       <SiteSettingsProvider>
+        <ScrollToTop />
         <div className={`min-h-screen flex flex-col font-sans text-dark bg-light`}>
           {/* Only show Navbar for non-admin routes */}
           {location.pathname !== '/admin/login' && <Navbar />}

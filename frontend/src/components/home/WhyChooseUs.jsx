@@ -62,10 +62,10 @@ const WhyChooseUs = () => {
                 className="group p-8 bg-white border border-gray-100 rounded-xl shadow-card hover:shadow-card-hover transition-all duration-300 relative overflow-hidden"
               >
                 {/* Hover decorative background */}
-                <div className="absolute top-0 right-0 w-24 h-24 bg-red-50 rounded-bl-full -mr-12 -mt-12 transition-transform group-hover:scale-150 duration-500 z-0" />
+                <div className="absolute top-0 right-0 w-24 h-24 bg-green-50 rounded-bl-full -mr-12 -mt-12 transition-transform group-hover:scale-150 duration-500 z-0" />
 
                 <div className="relative z-10">
-                  <div className="w-14 h-14 bg-red-50 rounded-lg flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+                  <div className="w-14 h-14 bg-green-50 rounded-lg flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-300">
                     <Icon size={28} />
                   </div>
                   <h3 className="text-xl font-bold text-gray-800 mb-3 group-hover:text-primary transition-colors">

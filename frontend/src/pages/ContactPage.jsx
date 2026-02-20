@@ -141,7 +141,7 @@ const ContactPage = () => {
                       href={safeSettings.socialInstagram}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-primary hover:text-red-700 font-medium flex items-center"
+                      className="text-primary hover:text-green-700 font-medium flex items-center"
                     >
                       Follow us online
                     </a>
@@ -237,7 +237,7 @@ const ContactPage = () => {
                 <button
                   type="submit"
                   disabled={loading}
-                  className="w-full bg-primary text-white font-bold py-4 rounded-lg hover:bg-red-700 transition-colors shadow-lg flex items-center justify-center disabled:opacity-70 disabled:cursor-not-allowed"
+                  className="w-full bg-primary text-white font-bold py-4 rounded-lg hover:bg-green-700 transition-colors shadow-lg flex items-center justify-center disabled:opacity-70 disabled:cursor-not-allowed"
                 >
                   {loading ? 'Sending...' : (
                     <>
@@ -256,7 +256,7 @@ const ContactPage = () => {
 
 const ContactCard = ({ icon: Icon, title, content }) => (
   <div className="flex items-start p-4 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors duration-300">
-    <div className="bg-white p-3 rounded-full shadow-sm mr-4 text-primary transition-colors hover:text-red-700">
+    <div className="bg-white p-3 rounded-full shadow-sm mr-4 text-primary transition-colors hover:text-green-700">
       <Icon size={24} />
     </div>
     <div>

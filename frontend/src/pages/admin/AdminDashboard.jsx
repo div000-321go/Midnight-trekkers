@@ -178,7 +178,7 @@ const AdminDashboard = () => {
                 />
                 <Bar
                   dataKey="treks"
-                  fill="#E53935"
+                  fill="#16A34A"
                   radius={[4, 4, 0, 0]}
                   barSize={40}
                 />
@@ -200,14 +200,14 @@ const AdminDashboard = () => {
         >
           <div className="flex items-center justify-between mb-6">
             <h2 className="text-xl font-bold text-gray-800">Recent Treks</h2>
-            <Link to="/admin/treks" className="text-primary hover:text-red-700 text-sm font-semibold hover:underline">
+            <Link to="/admin/treks" className="text-primary hover:text-green-700 text-sm font-semibold hover:underline">
               View All
             </Link>
           </div>
           <div className="space-y-4 overflow-y-auto max-h-[320px] pr-2 custom-scrollbar">
             {stats?.recentTreks && stats.recentTreks.length > 0 ? (
               stats.recentTreks.map((trek, index) => (
-                <div key={index} className="flex items-center justify-between p-4 bg-gray-50 hover:bg-red-50 rounded-lg transition-colors group">
+                <div key={index} className="flex items-center justify-between p-4 bg-gray-50 hover:bg-green-50 rounded-lg transition-colors group">
                   <div>
                     <div className="font-semibold text-gray-800 group-hover:text-primary transition-colors">{trek.title}</div>
                     <div className="text-xs text-gray-500 mt-1 flex items-center">

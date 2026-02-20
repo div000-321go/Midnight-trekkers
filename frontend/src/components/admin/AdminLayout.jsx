@@ -71,7 +71,7 @@ const AdminLayout = ({ children }) => {
                 onClick={() => setSidebarOpen(false)}
                 className={`flex items-center space-x-3 px-4 py-3 rounded-lg transition-all duration-200 group ${active
                   ? 'bg-primary text-white shadow-md'
-                  : 'text-gray-600 hover:bg-red-50 hover:text-primary'
+                  : 'text-gray-600 hover:bg-green-50 hover:text-primary'
                   }`}
               >
                 <Icon size={20} className={`${active ? 'text-white' : 'text-gray-400 group-hover:text-primary'}`} />
@@ -83,7 +83,7 @@ const AdminLayout = ({ children }) => {
           <div className="pt-8 border-t border-gray-100 mt-8">
             <button
               onClick={handleLogout}
-              className="flex items-center space-x-3 px-4 py-3 w-full rounded-lg text-gray-500 hover:bg-red-50 hover:text-red-600 transition-all font-medium"
+              className="flex items-center space-x-3 px-4 py-3 w-full rounded-lg text-gray-500 hover:bg-green-50 hover:text-green-600 transition-all font-medium"
             >
               <FiLogOut size={20} />
               <span>Logout</span>

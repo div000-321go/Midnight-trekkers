@@ -78,7 +78,7 @@ const HeroSection = () => {
           >
             <Link
               to="/treks"
-              className="px-8 py-4 bg-primary text-white font-bold rounded hover:bg-red-700 transition-all flex items-center justify-center shadow-lg hover:shadow-red-500/20"
+              className="px-8 py-4 bg-primary text-white font-bold rounded hover:bg-green-700 transition-all flex items-center justify-center shadow-lg hover:shadow-green-500/20"
             >
               EXPLORE TREKS <FiArrowRight className="ml-2" />
             </Link>

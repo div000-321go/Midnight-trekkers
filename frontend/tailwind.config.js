@@ -7,11 +7,11 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Trek The Himalayas Theme - Light with Red Accent
+        // Trek The Himalayas Theme - Light with Green Accent
         primary: {
-          DEFAULT: '#E53935',
-          light: '#EF5350',
-          dark: '#C62828',
+          DEFAULT: '#16A34A',
+          light: '#22C55E',
+          dark: '#15803D',
         },
         // Background colors
         light: {
@@ -31,22 +31,22 @@ export default {
           red: '#E53935',
           orange: '#FF5722',
           blue: '#1976D2',
-          green: '#43A047',
+          green: '#16A34A',
         },
         // Legacy support for existing components
         forest: {
-          DEFAULT: '#E53935',
-          light: '#EF5350',
-          lighter: '#FFCDD2',
+          DEFAULT: '#16A34A',
+          light: '#22C55E',
+          lighter: '#BBF7D0',
         },
         aurora: {
-          cyan: '#E53935',
-          'cyan-light': '#EF5350',
-          violet: '#E53935',
-          'violet-light': '#EF5350',
-          pink: '#E53935',
-          amber: '#FF5722',
-          'amber-light': '#FF7043',
+          cyan: '#16A34A',
+          'cyan-light': '#22C55E',
+          violet: '#16A34A',
+          'violet-light': '#22C55E',
+          pink: '#16A34A',
+          amber: '#15803D',
+          'amber-light': '#166534',
         },
       },
       fontFamily: {
@@ -57,8 +57,8 @@ export default {
         'card': '0 2px 8px rgba(0,0,0,0.08)',
         'card-hover': '0 8px 24px rgba(0,0,0,0.12)',
         'nav': '0 2px 4px rgba(0,0,0,0.04)',
-        'button': '0 2px 4px rgba(229,57,53,0.2)',
-        'button-hover': '0 4px 12px rgba(229,57,53,0.3)',
+        'button': '0 2px 4px rgba(22,163,74,0.2)',
+        'button-hover': '0 4px 12px rgba(22,163,74,0.3)',
       },
       animation: {
         'fade-in': 'fadeIn 0.5s ease-in-out',

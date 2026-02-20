@@ -58,7 +58,7 @@ const AdminBlogs = () => {
         </div>
         <button
           onClick={() => { setEditingBlog(null); setShowModal(true); }}
-          className="mt-4 md:mt-0 px-6 py-2 bg-primary text-white rounded-lg hover:bg-red-700 transition flex items-center shadow-md shadow-red-100"
+          className="mt-4 md:mt-0 px-6 py-2 bg-primary text-white rounded-lg hover:bg-green-700 transition flex items-center shadow-md shadow-green-100"
         >
           <FiPlus className="mr-2" /> Add New Post
         </button>
@@ -301,7 +301,7 @@ const BlogModal = ({ onClose, onSave, blog }) => {
             <button
               type="submit"
               disabled={saving}
-              className="px-6 py-2 bg-primary text-white rounded-lg hover:bg-red-700 transition shadow-lg shadow-red-100 disabled:opacity-50"
+              className="px-6 py-2 bg-primary text-white rounded-lg hover:bg-green-700 transition shadow-lg shadow-green-100 disabled:opacity-50"
             >
               {saving ? 'Saving...' : 'Save Post'}
             </button>

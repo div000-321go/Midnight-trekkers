@@ -103,7 +103,7 @@ const Navbar = () => {
                       >
                         <Link
                           to="/treks?category=Weekend"
-                          className="block px-6 py-3 text-gray-700 hover:text-primary hover:bg-red-50 transition-colors font-medium border-b border-gray-100"
+                          className="block px-6 py-3 text-gray-700 hover:text-primary hover:bg-green-50 transition-colors font-medium border-b border-gray-100"
                           onClick={() => setWeekendDropdownOpen(false)}
                         >
                           All Weekend Treks
@@ -112,7 +112,7 @@ const Navbar = () => {
                           <Link
                             key={region}
                             to={`/treks?category=Weekend&region=${encodeURIComponent(region)}`}
-                            className="block px-6 py-3 text-gray-600 hover:text-primary hover:bg-red-50 transition-colors text-sm"
+                            className="block px-6 py-3 text-gray-600 hover:text-primary hover:bg-green-50 transition-colors text-sm"
                             onClick={() => setWeekendDropdownOpen(false)}
                           >
                             {region}

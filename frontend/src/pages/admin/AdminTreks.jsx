@@ -291,7 +291,7 @@ const AdminTreks = () => {
               resetForm();
               setShowForm(true);
             }}
-            className="flex items-center space-x-2 px-6 py-3 bg-primary hover:bg-red-700 text-white rounded-lg font-bold shadow-md hover:shadow-lg transition-all transform hover:-translate-y-1"
+            className="flex items-center space-x-2 px-6 py-3 bg-primary hover:bg-green-700 text-white rounded-lg font-bold shadow-md hover:shadow-lg transition-all transform hover:-translate-y-1"
           >
             <FiPlus />
             <span>Add New Trek</span>
@@ -501,7 +501,7 @@ const AdminTreks = () => {
                         <button
                           type="button"
                           onClick={addItineraryDay}
-                          className="flex items-center space-x-1 px-3 py-1.5 bg-primary text-white text-sm rounded-lg hover:bg-red-700 transition-colors"
+                          className="flex items-center space-x-1 px-3 py-1.5 bg-primary text-white text-sm rounded-lg hover:bg-green-700 transition-colors"
                         >
                           <FiPlus size={14} />
                           <span>Add Day</span>
@@ -764,7 +764,7 @@ const AdminTreks = () => {
                     form="trekForm"
                     type="submit"
                     disabled={uploading}
-                    className="px-8 py-3 bg-primary hover:bg-red-700 text-white rounded-lg font-bold shadow-md hover:shadow-lg transition-all transform hover:-translate-y-1 disabled:opacity-70 flex items-center space-x-2"
+                    className="px-8 py-3 bg-primary hover:bg-green-700 text-white rounded-lg font-bold shadow-md hover:shadow-lg transition-all transform hover:-translate-y-1 disabled:opacity-70 flex items-center space-x-2"
                   >
                     {uploading ? (
                       <>
