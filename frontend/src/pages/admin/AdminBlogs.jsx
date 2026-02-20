@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { FiPlus, FiGrid, FiList, FiSearch, FiEdit2, FiTrash2, FiFileText, FiImage, FiX } from 'react-icons/fi';
 import toast from 'react-hot-toast';
 import { useAdminAuth, useSiteSettings } from '../../context/AdminAuthContext';
+import RichTextEditor from '../../components/admin/RichTextEditor';
 
 const AdminBlogs = () => {
   const { fetchSettings: triggerGlobalRefresh } = useSiteSettings();
@@ -260,12 +261,10 @@ const BlogModal = ({ onClose, onSave, blog }) => {
 
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-2">Content</label>
-            <textarea
-              required
-              rows={8}
+            <RichTextEditor
               value={formData.content}
-              onChange={e => setFormData({ ...formData, content: e.target.value })}
-              className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:ring-2 focus:ring-primary/20 outline-none resize-none"
+              onChange={(value) => setFormData({ ...formData, content: value })}
+              placeholder="Write your blog content here..."
             />
           </div>
 

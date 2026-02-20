@@ -5,6 +5,7 @@ import { FiPlus, FiEdit, FiTrash2, FiEye, FiImage, FiX, FiUpload, FiFilter, FiSe
 import api from '../../utils/api';
 import toast from 'react-hot-toast';
 import { useSiteSettings } from '../../context/AdminAuthContext';
+import RichTextEditor from '../../components/admin/RichTextEditor';
 
 const AdminTreks = () => {
   const { fetchSettings: triggerGlobalRefresh } = useSiteSettings();
@@ -415,13 +416,10 @@ const AdminTreks = () => {
                     </div>
                     <div>
                       <label className="block text-sm font-bold mb-2 text-gray-700">Full Description</label>
-                      <textarea
+                      <RichTextEditor
                         value={formData.description}
-                        onChange={(e) => setFormData({ ...formData, description: e.target.value })}
-                        required
-                        rows={4}
+                        onChange={(value) => setFormData({ ...formData, description: value })}
                         placeholder="Detailed information about the trek..."
-                        className="w-full px-4 py-3 bg-white border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all"
                       />
                     </div>
 

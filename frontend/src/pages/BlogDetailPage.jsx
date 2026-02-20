@@ -82,8 +82,8 @@ const BlogDetailPage = () => {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 -mt-10 relative z-10">
         <div className="bg-white rounded-t-3xl shadow-xl p-8 md:p-12 min-h-[400px]">
           <div
-            className="prose prose-lg md:prose-xl max-w-none text-gray-800 leading-relaxed font-serif"
-            dangerouslySetInnerHTML={{ __html: blog.content.replace(/\n/g, '<br/>') }}
+            className="rich-content prose prose-lg md:prose-xl max-w-none text-gray-800 leading-relaxed"
+            dangerouslySetInnerHTML={{ __html: blog.content }}
           />
 
           {/* Share / Tags */}

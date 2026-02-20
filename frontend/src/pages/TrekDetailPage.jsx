@@ -148,9 +148,10 @@ const TrekDetailPage = () => {
             {/* Description */}
             <div className="glass-strong rounded-xl p-6 border border-white/10">
               <h2 className="text-2xl font-bold mb-4">About This Trek</h2>
-              <p className="text-gray-300 leading-relaxed whitespace-pre-line">
-                {trek.description}
-              </p>
+              <div
+                className="rich-content text-gray-300 leading-relaxed"
+                dangerouslySetInnerHTML={{ __html: trek.description }}
+              />
             </div>
 
             {/* Itinerary */}
