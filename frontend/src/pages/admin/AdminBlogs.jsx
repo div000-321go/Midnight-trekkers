@@ -172,7 +172,7 @@ const BlogCard = ({ blog, viewMode, onEdit, onDelete }) => (
       </div>
 
       <p className="text-sm text-gray-500 mb-4 line-clamp-2">
-        {stripHtml(blog.excerpt || blog.content)}
+        {stripHtml(blog.content)}
       </p>
 
       <div className="flex justify-between items-center">
