@@ -59,8 +59,13 @@ export const createBlog = async (req, res) => {
       };
     }
 
+    // Generate excerpt from content
+    const content = req.body.content || '';
+    const excerpt = content.replace(/<[^>]*>?/gm, '').substring(0, 150) + '...';
+
     const blog = await Blog.create({
       ...req.body,
+      excerpt,
       image
     });
 
@@ -103,10 +108,13 @@ export const updateBlog = async (req, res) => {
       };
     }
 
-    blog = await Blog.findByIdAndUpdate(req.params.id, {
-      ...req.body,
-      image
-    }, {
+    // Update excerpt if content is changed
+    let updateData = { ...req.body, image };
+    if (req.body.content) {
+      updateData.excerpt = req.body.content.replace(/<[^>]*>?/gm, '').substring(0, 150) + '...';
+    }
+
+    blog = await Blog.findByIdAndUpdate(req.params.id, updateData, {
       new: true,
       runValidators: true
     });
