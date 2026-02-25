@@ -6,6 +6,20 @@ import toast from 'react-hot-toast';
 import { useAdminAuth, useSiteSettings } from '../../context/AdminAuthContext';
 import RichTextEditor from '../../components/admin/RichTextEditor';
 
+const stripHtml = (html) => {
+  if (!html) return '';
+  const tmp = document.createElement("DIV");
+  tmp.innerHTML = html;
+  let text = tmp.textContent || tmp.innerText || "";
+
+  // If the text still contains encoded-then-decoded tags like <h1>, strip them too
+  if (text.includes('<') && text.includes('>')) {
+    tmp.innerHTML = text;
+    text = tmp.textContent || tmp.innerText || "";
+  }
+  return text;
+};
+
 const AdminBlogs = () => {
   const { fetchSettings: triggerGlobalRefresh } = useSiteSettings();
   const [blogs, setBlogs] = useState([]);
@@ -157,7 +171,9 @@ const BlogCard = ({ blog, viewMode, onEdit, onDelete }) => (
         )}
       </div>
 
-      <p className="text-sm text-gray-500 mb-4 line-clamp-2">{blog.excerpt}</p>
+      <p className="text-sm text-gray-500 mb-4 line-clamp-2">
+        {stripHtml(blog.excerpt || blog.content)}
+      </p>
 
       <div className="flex justify-between items-center">
         {viewMode === 'list' && (

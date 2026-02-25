@@ -10,7 +10,13 @@ const stripHtml = (html) => {
   if (!html) return '';
   const tmp = document.createElement("DIV");
   tmp.innerHTML = html;
-  return tmp.textContent || tmp.innerText || "";
+  let text = tmp.textContent || tmp.innerText || "";
+
+  if (text.includes('<') && text.includes('>')) {
+    tmp.innerHTML = text;
+    text = tmp.textContent || tmp.innerText || "";
+  }
+  return text;
 };
 
 const BlogsPage = () => {
