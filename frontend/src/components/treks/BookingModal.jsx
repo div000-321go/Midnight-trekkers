@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FiX, FiUser, FiMail, FiPhone, FiUsers, FiCalendar, FiMessageSquare } from 'react-icons/fi';
 import api from '../../utils/api';
@@ -224,6 +225,13 @@ const BookingModal = ({ isOpen, onClose, trek }) => {
                 'Submit Booking Request'
               )}
             </button>
+
+            <p className="text-center text-sm text-content-muted">
+              By submitting this form, you agree to our{' '}
+              <Link to="/privacy-policy" onClick={onClose} className="text-forest hover:underline font-medium">
+                Privacy Policy
+              </Link>.
+            </p>
 
             <p className="text-center text-sm text-content-muted">
               No payment required now. We'll contact you to confirm your booking.

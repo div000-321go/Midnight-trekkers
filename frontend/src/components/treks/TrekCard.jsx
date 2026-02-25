@@ -10,6 +10,14 @@ const difficultyColors = {
   Extreme: 'bg-red-100 text-red-700 border-red-200',
 };
 
+// Helper function to strip HTML tags
+const stripHtml = (html) => {
+  if (!html) return '';
+  const tmp = document.createElement("DIV");
+  tmp.innerHTML = html;
+  return tmp.textContent || tmp.innerText || "";
+};
+
 const TrekCard = ({ trek, index = 0 }) => {
   const [imageLoaded, setImageLoaded] = useState(false);
   const mainImage = trek.images?.[0]?.url || 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800';
@@ -79,7 +87,7 @@ const TrekCard = ({ trek, index = 0 }) => {
           </div>
 
           <p className="text-gray-600 text-sm mb-4 line-clamp-2 leading-relaxed flex-grow">
-            {trek.shortDescription}
+            {stripHtml(trek.shortDescription)}
           </p>
 
           <div className="mt-auto border-t border-gray-100 pt-4 flex items-center justify-between">

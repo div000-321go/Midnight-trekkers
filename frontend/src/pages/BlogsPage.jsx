@@ -5,6 +5,14 @@ import { FiCalendar, FiUser, FiArrowRight } from 'react-icons/fi';
 import api from '../utils/api';
 import { useSiteSettings } from '../context/AdminAuthContext';
 
+// Helper function to strip HTML tags for excerpt
+const stripHtml = (html) => {
+  if (!html) return '';
+  const tmp = document.createElement("DIV");
+  tmp.innerHTML = html;
+  return tmp.textContent || tmp.innerText || "";
+};
+
 const BlogsPage = () => {
   const { lastSync } = useSiteSettings();
   const [blogs, setBlogs] = useState([]);
@@ -102,7 +110,7 @@ const BlogCard = ({ blog, index }) => (
       </h2>
 
       <p className="text-gray-600 text-sm mb-4 line-clamp-3">
-        {blog.excerpt}
+        {stripHtml(blog.excerpt || blog.content)}
       </p>
 
       <div className="mt-auto">

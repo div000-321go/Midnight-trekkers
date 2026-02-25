@@ -58,7 +58,7 @@ const Footer = () => {
               </span>
             </div>
             <p className="text-gray-500 text-sm leading-relaxed mb-6">
-              {safeSettings.siteName} is your trusted partner for Himalayan adventures. We prioritize safety, sustainability, and creating unforgettable memories for every trekker.
+              Midnight Trekkers is your trusted companion for Sahyadri adventures across Maharashtra. We explore majestic forts, thrilling night treks, and breathtaking sunrise viewpoints while prioritizing safety, eco-friendly trekking, and unforgettable experiences for every explorer.
             </p>
             <div className="flex space-x-4">
               {safeSettings.socialFacebook && <SocialIcon Icon={FiFacebook} href={safeSettings.socialFacebook} />}
@@ -140,7 +140,7 @@ const Footer = () => {
             </div>
           </div>
           <div className="flex space-x-6">
-            <Link to="/about" className="hover:text-primary transition-colors">Privacy Policy</Link>
+            <Link to="/privacy-policy" className="hover:text-primary transition-colors">Privacy Policy</Link>
             <Link to="/contact" className="hover:text-primary transition-colors">Contact Support</Link>
           </div>
         </div>

@@ -11,6 +11,7 @@ import ContactPage from './pages/ContactPage';
 import BlogsPage from './pages/BlogsPage';
 import BlogDetailPage from './pages/BlogDetailPage';
 import AboutPage from './pages/AboutPage';
+import PrivacyPolicy from './pages/PrivacyPolicy';
 import AdminLoginPage from './pages/admin/AdminLoginPage';
 import AdminDashboard from './pages/admin/AdminDashboard';
 import AdminTreks from './pages/admin/AdminTreks';
@@ -41,6 +42,7 @@ function App() {
               <Route path="/about" element={<AboutPage />} />
               <Route path="/blog" element={<BlogsPage />} />
               <Route path="/blog/:id" element={<BlogDetailPage />} />
+              <Route path="/privacy-policy" element={<PrivacyPolicy />} />
 
               {/* Admin Login (no layout) */}
               <Route path="/admin/login" element={<AdminLoginPage />} />

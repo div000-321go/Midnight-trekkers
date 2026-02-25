@@ -49,6 +49,7 @@ const Navbar = () => {
           <div className="flex space-x-4">
             <Link to="/about" className="hover:underline">About Us</Link>
             <Link to="/blog" className="hover:underline">Blog</Link>
+            <Link to="/privacy-policy" className="hover:underline">Privacy Policy</Link>
           </div>
         </div>
       </div>
@@ -206,6 +207,10 @@ const Navbar = () => {
 
                 <MobileNavLink to="/contact" onClick={() => setMobileMenuOpen(false)}>
                   Contact Us
+                </MobileNavLink>
+
+                <MobileNavLink to="/privacy-policy" onClick={() => setMobileMenuOpen(false)}>
+                  Privacy Policy
                 </MobileNavLink>
               </div>
             </motion.div>
